@@ -18,10 +18,10 @@ Data collection, pipeline engineering, and empirical panel analysis evaluating h
 
 | # | Finding | Evidence |
 |---|---|---|
-| 1 | PhD scholar base drives research output, not faculty headcount alone | β = 0.32–0.64 (p<0.01), Two-Way FE |
-| 2 | Faculty-student ratio improves placement rate, ~2× stronger in Tier 2 than Tier 1 | β = +0.48 (p<0.05), Random Effects |
-| 3 | "Gaming/dilution" hypothesis is **rejected** — volume growth expands Q1/Q2 share | +6.63pp Q1+Q2, −5.36pp Q3+Q4 (p<0.001) |
-| 4 | PhD scholars are the dual engine of both volume *and* quality | β = +4.24 on %Q1 (p<0.01) |
+| 1 | PhD scholar base drives research output, not faculty headcount alone | β = 0.32–0.38 (p<0.05), Two-Way FE |
+| 2 | Faculty-student ratio improves graduate placement rate | β = +0.48 (p=0.016), Random Effects (Wooldridge CRE p=0.231) |
+| 3 | "Gaming/dilution" hypothesis is **rejected** — volume growth expands Q1/Q2 share | β = +6.15 Q1+Q2, −6.15 Q3+Q4 (p<0.001; ~+0.62pp per 10% vol) |
+| 4 | PhD scholars are the dual engine of both volume *and* quality | β = +4.09 on %Q1 (p=0.005), Two-Way FE |
 
 Full methodology, all 9 regression tables, and all 7 figures: [`RESEARCH_RESULTS.md`](RESEARCH_RESULTS.md).
 
